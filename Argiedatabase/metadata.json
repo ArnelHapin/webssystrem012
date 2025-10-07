@@ -1,0 +1,5 @@
+{
+  "name": "Real-time Order Dashboard",
+  "description": "A dynamic dashboard that visualizes order data from a Supabase database using pie charts. It features real-time updates and provides AI-generated insights about the data.",
+  "requestFramePermissions": []
+}
